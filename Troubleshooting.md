@@ -2,7 +2,7 @@ Linux and Lua trouble `e` sometimes. If you run into any problems with compiling
 
 On some Linux systems, you might have to first install `libreadline`—or `libreadline-dev`, depending on your package manager. This is required by Lua.
 
-If there are still problems, you can adjust the `LUA_OPT` flag to your operating system, and see whether that changes anything. Valid values are: ``. `generic` is the default. Your make call might then look like this:
+If there are still problems, you can adjust the `LUA_OPT` flag to your operating system, and see whether that changes anything. Valid values are: `aix bsd c89 freebsd generic linux macosx mingw posix solaris`. `generic` is the default. Your make call might then look like this:
 
 ```
 make install_lua LUA_OPT=linux
